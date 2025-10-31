@@ -1,0 +1,21 @@
+fastapi
+uvicorn
+openai
+pymongo
+python-dotenv
+
+
+
+cd C:\Dev\yxa-backend
+.\venv\Scripts\Activate.ps1
+uvicorn main:app --reload
+
+MongolDB
+Username
+yeesoyeeso248_db_user
+Password
+yeesocapito123
+
+link to MongoDB: python main.py
+
+mongodb+srv://yeesocapito:<db_password>@cluster0.otrwe3z.mongodb.net/?appName=Cluster0

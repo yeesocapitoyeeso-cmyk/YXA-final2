@@ -1,0 +1,877 @@
+[
+  {
+    "timestamp": "2025-10-15T19:34:57.620968",
+    "user_message": "what is the exact time lauch will start",
+    "bot_reply": "The school day starts at 8:00 AM, the flag ceremony is at 7:30 AM, and dismissal is at 5:00 PM."
+  },
+  {
+    "timestamp": "2025-10-15T19:34:58.479343",
+    "user_message": "what is the exact time lauch will start",
+    "bot_reply": "The school day starts at 8:00 AM, the flag ceremony is at 7:30 AM, and dismissal is at 5:00 PM."
+  },
+  {
+    "timestamp": "2025-10-15T19:36:30.799874",
+    "user_message": "what is the time for lunch",
+    "bot_reply": "Lunch time at the school starts at 12:00 PM."
+  },
+  {
+    "timestamp": "2025-10-15T19:36:31.796495",
+    "user_message": "what is the time for lunch",
+    "bot_reply": "Lunch time at the school starts at 12:00 PM."
+  },
+  {
+    "timestamp": "2025-10-15T20:04:44.136838",
+    "user_message": "what time will lunch will start",
+    "bot_reply": " Here\u2019s what I found: The school day starts at 8:00 AM. Lunch time at the school starts at 12:00 PM."
+  },
+  {
+    "timestamp": "2025-10-15T20:09:24.420686",
+    "user_message": "what time will school lunch start?",
+    "bot_reply": "The school day starts at 8:00 AM."
+  },
+  {
+    "timestamp": "2025-10-15T20:09:25.495218",
+    "user_message": "what time will school lunch start?",
+    "bot_reply": "The school day starts at 8:00 AM."
+  },
+  {
+    "timestamp": "2025-10-15T20:10:52.852903",
+    "user_message": "What is school lunch will start",
+    "bot_reply": "The school day starts at 8:00 AM."
+  },
+  {
+    "timestamp": "2025-10-15T20:10:57.140989",
+    "user_message": "What is school lunch will start",
+    "bot_reply": "The school day starts at 8:00 AM."
+  },
+  {
+    "timestamp": "2025-10-15T20:17:32.214849",
+    "user_message": "what time we will eat",
+    "bot_reply": "Lunch time at the school starts at 12:00 PM."
+  },
+  {
+    "timestamp": "2025-10-15T20:46:56.446180",
+    "user_message": "what time is the school start",
+    "bot_reply": "Here\u2019s what I found:\n- The school day starts at 8:00 AM.\n- The flag ceremony is at 7:30 AM.\n- School dismissal is at 5:00 PM.\n- Lunch time at the school starts at 12:00 PM.\n- The library is open from 8 AM to 8 PM on weekdays, and 9 AM to 5 PM on weekends.",
+    "matched_keywords": [
+      "time",
+      "school",
+      "start"
+    ],
+    "score": 3
+  },
+  {
+    "timestamp": "2025-10-16T08:38:44.804683",
+    "user_message": "Hello",
+    "bot_reply": "Sorry, I don\u2019t have information about that. Can you ask something else about campus?",
+    "matched_keywords": [],
+    "score": 0
+  },
+  {
+    "timestamp": "2025-10-16T08:42:53.751734",
+    "user_message": "Hello",
+    "bot_reply": "Here\u2019s what I found:\n- Hello, Welcome to YXA School! How can I assist you today?",
+    "matched_keywords": [
+      "hello"
+    ],
+    "score": 0.5
+  },
+  {
+    "timestamp": "2025-10-16T08:46:49.779386",
+    "user_message": "what time will school start",
+    "bot_reply": "Here\u2019s what I found:\n- The school day starts at 8:00 AM.\n- The flag ceremony is at 7:30 AM.\n- School dismissal is at 5:00 PM.\n- Lunch time at the school starts at 12:00 PM.\n- The library is open from 8 AM to 8 PM on weekdays, and 9 AM to 5 PM on weekends.",
+    "matched_keywords": [
+      "time",
+      "school",
+      "start"
+    ],
+    "score": 3
+  },
+  {
+    "timestamp": "2025-10-16T16:39:22.564111",
+    "user_message": "what time is school going to start",
+    "bot_reply": "Here\u2019s what I found:\n- The school day starts at 8:00 AM.\n- The flag ceremony is at 7:30 AM.\n- School dismissal is at 5:00 PM.\n- Lunch time at the school starts at 12:00 PM.\n- The library is open from 8 AM to 8 PM on weekdays, and 9 AM to 5 PM on weekends.",
+    "matched_keywords": [
+      "time",
+      "school",
+      "start"
+    ],
+    "score": 3
+  },
+  {
+    "timestamp": "2025-10-16T16:40:19.421516",
+    "user_message": "in cafeteria what kind of foods do they serve?",
+    "bot_reply": "Here\u2019s what I found:\n- Today the cafeteria serves pasta, chicken adobo, and vegetable salad.\n- Lunch time at the school starts at 12:00 PM.\n- You can find the campus map here: www.example.com/campus-map",
+    "matched_keywords": [
+      "cafeteria",
+      "foods",
+      "serve?"
+    ],
+    "score": 2.0
+  },
+  {
+    "timestamp": "2025-10-16T23:01:41.243401",
+    "user_message": "what time is the school end",
+    "bot_reply": "Here\u2019s what I found:\n- School dismissal is at 5:00 PM.\n- The school day starts at 8:00 AM.\n- The flag ceremony is at 7:30 AM.\n- Lunch time at the school starts at 12:00 PM.\n- The library is open from 8 AM to 8 PM on weekdays, and 9 AM to 5 PM on weekends.",
+    "matched_keywords": [
+      "time",
+      "school",
+      "end"
+    ],
+    "score": 3
+  },
+  {
+    "timestamp": "2025-10-16T23:01:49.286202",
+    "user_message": "thank you",
+    "bot_reply": "Sorry, I don\u2019t have information about that. Can you ask something else about campus?",
+    "matched_keywords": [],
+    "score": 0
+  },
+  {
+    "timestamp": "2025-10-16T23:06:58.795196",
+    "user_message": "hello",
+    "bot_reply": "Here\u2019s what I found:\n- Hello, Welcome to YXA School! How can I assist you today?",
+    "matched_keywords": [
+      "hello"
+    ],
+    "score": 0.5
+  },
+  {
+    "timestamp": "2025-10-16T23:07:06.296412",
+    "user_message": "goodmorning",
+    "bot_reply": "Here\u2019s what I found:\n- Hello, Welcome to YXA School! How can I assist you today?",
+    "matched_keywords": [
+      "goodmorning"
+    ],
+    "score": 0.5
+  },
+  {
+    "timestamp": "2025-10-16T23:07:22.135832",
+    "user_message": "thank you so much ai",
+    "bot_reply": "Sorry, I don\u2019t have information about that. Can you ask something else about campus?",
+    "matched_keywords": [],
+    "score": 0
+  },
+  {
+    "timestamp": "2025-10-16T23:07:33.767204",
+    "user_message": "Thank you so much Ai",
+    "bot_reply": "Sorry, I don\u2019t have information about that. Can you ask something else about campus?",
+    "matched_keywords": [],
+    "score": 0
+  },
+  {
+    "timestamp": "2025-10-16T23:07:42.428354",
+    "user_message": "Thank you so much AI",
+    "bot_reply": "Sorry, I don\u2019t have information about that. Can you ask something else about campus?",
+    "matched_keywords": [],
+    "score": 0
+  },
+  {
+    "timestamp": "2025-10-16T23:09:06.018917",
+    "user_message": "Hello ai",
+    "bot_reply": "Here\u2019s what I found:\n- Hello, Welcome to YXA School! How can I assist you today?\n- Hello, Welcome to YXA School! How can I assist you today?",
+    "matched_keywords": [
+      "hello"
+    ],
+    "score": 0.5
+  },
+  {
+    "timestamp": "2025-10-16T23:09:47.762083",
+    "user_message": "hey",
+    "bot_reply": "Sorry, I don\u2019t have information about that. Can you ask something else about campus?",
+    "matched_keywords": [],
+    "score": 0
+  },
+  {
+    "timestamp": "2025-10-16T23:09:53.842418",
+    "user_message": "Hey",
+    "bot_reply": "Sorry, I don\u2019t have information about that. Can you ask something else about campus?",
+    "matched_keywords": [],
+    "score": 0
+  },
+  {
+    "timestamp": "2025-10-16T23:09:58.815783",
+    "user_message": "thank you",
+    "bot_reply": "Here\u2019s what I found:\n- You're welcome! Is there anything else I can help you with?",
+    "matched_keywords": [
+      "thank"
+    ],
+    "score": 0.5
+  },
+  {
+    "timestamp": "2025-10-16T23:10:11.999706",
+    "user_message": "Hi",
+    "bot_reply": "Sorry, I don\u2019t have information about that. Can you ask something else about campus?",
+    "matched_keywords": [],
+    "score": 0
+  },
+  {
+    "timestamp": "2025-10-16T23:10:17.019617",
+    "user_message": "Hey",
+    "bot_reply": "Sorry, I don\u2019t have information about that. Can you ask something else about campus?",
+    "matched_keywords": [],
+    "score": 0
+  },
+  {
+    "timestamp": "2025-10-16T23:23:28.773739",
+    "user_message": "hello",
+    "bot_reply": [
+      "Hello, Welcome to YXA School! How can I assist you today?"
+    ],
+    "matched_keywords": [
+      "hello"
+    ],
+    "score": 1
+  },
+  {
+    "timestamp": "2025-10-16T23:23:36.259458",
+    "user_message": "helloo",
+    "bot_reply": [
+      "Hello, Welcome to YXA School! How can I assist you today?"
+    ],
+    "matched_keywords": [
+      "helloo"
+    ],
+    "score": 0.5
+  },
+  {
+    "timestamp": "2025-10-16T23:23:45.568046",
+    "user_message": "what time will school start",
+    "bot_reply": [
+      "Classes start at 8:00 AM every weekday.",
+      "Our school day officially begins at 8 AM. Don\u2019t be late!",
+      "YXA classes start bright and early at 8:00 AM!"
+    ],
+    "matched_keywords": [
+      "time",
+      "school",
+      "start"
+    ],
+    "score": 3
+  },
+  {
+    "timestamp": "2025-10-16T23:25:31.856474",
+    "user_message": "hello",
+    "bot_reply": [
+      "Hello, Welcome to YXA School! How can I assist you today?"
+    ],
+    "matched_keywords": [
+      "hello"
+    ],
+    "score": 1
+  },
+  {
+    "timestamp": "2025-10-16T23:27:13.321317",
+    "user_message": "hello",
+    "bot_reply": [
+      "Hello, Welcome to YXA School! How can I assist you today?"
+    ],
+    "matched_keywords": [
+      "hello"
+    ],
+    "score": 1
+  },
+  {
+    "timestamp": "2025-10-16T23:33:17.069212",
+    "user_message": "a",
+    "bot_reply": "Hmm, that\u2019s interesting! Can you tell me a bit more?",
+    "matched_keywords": [],
+    "score": 0
+  },
+  {
+    "timestamp": "2025-10-16T23:33:22.755751",
+    "user_message": "hello",
+    "bot_reply": [
+      "Hello, Welcome to YXA School! How can I assist you today?"
+    ],
+    "matched_keywords": [
+      "hello"
+    ],
+    "score": 1
+  },
+  {
+    "timestamp": "2025-10-16T23:33:27.501294",
+    "user_message": "Hi",
+    "bot_reply": [
+      "Hello, Welcome to YXA School! How can I assist you today?"
+    ],
+    "matched_keywords": [
+      "hi"
+    ],
+    "score": 1
+  },
+  {
+    "timestamp": "2025-10-16T23:33:32.044073",
+    "user_message": "what",
+    "bot_reply": "Hmm, that\u2019s interesting! Can you tell me a bit more?",
+    "matched_keywords": [],
+    "score": 0
+  },
+  {
+    "timestamp": "2025-10-16T23:33:43.443142",
+    "user_message": "what time should school will start",
+    "bot_reply": [
+      "Classes start at 8:00 AM every weekday.",
+      "Our school day officially begins at 8 AM. Don\u2019t be late!",
+      "YXA classes start bright and early at 8:00 AM!"
+    ],
+    "matched_keywords": [
+      "time",
+      "school",
+      "start"
+    ],
+    "score": 3
+  },
+  {
+    "timestamp": "2025-10-21T20:04:38.859353",
+    "user_message": "What time is to school start",
+    "bot_reply": [
+      "Classes start at 8:00 AM every weekday.",
+      "Our school day officially begins at 8 AM. Don\u2019t be late!",
+      "YXA classes start bright and early at 8:00 AM!"
+    ],
+    "matched_keywords": [
+      "time",
+      "school",
+      "start"
+    ],
+    "score": 3
+  },
+  {
+    "timestamp": "2025-10-21T20:09:04.957169",
+    "user_message": "Hello",
+    "bot_reply": [
+      "Hello, Welcome to YXA School! How can I assist you today?"
+    ],
+    "matched_keywords": [
+      "hello"
+    ],
+    "score": 1
+  },
+  {
+    "timestamp": "2025-10-21T20:10:14.242607",
+    "user_message": "Hello",
+    "bot_reply": [
+      "Hello, Welcome to YXA School! How can I assist you today?"
+    ],
+    "matched_keywords": [
+      "hello"
+    ],
+    "score": 1
+  },
+  {
+    "timestamp": "2025-10-21T20:11:20.757704",
+    "user_message": "hello from diagnostic",
+    "bot_reply": [
+      "Hello, Welcome to YXA School! How can I assist you today?"
+    ],
+    "matched_keywords": [
+      "hello"
+    ],
+    "score": 1
+  },
+  {
+    "timestamp": "2025-10-21T20:13:42.991545",
+    "user_message": "Hello",
+    "bot_reply": [
+      "Hello, Welcome to YXA School! How can I assist you today?"
+    ],
+    "matched_keywords": [
+      "hello"
+    ],
+    "score": 1
+  },
+  {
+    "timestamp": "2025-10-21T20:14:05.805113",
+    "user_message": "Hi",
+    "bot_reply": [
+      "Hello, Welcome to YXA School! How can I assist you today?"
+    ],
+    "matched_keywords": [
+      "hi"
+    ],
+    "score": 1
+  },
+  {
+    "timestamp": "2025-10-21T20:14:09.976270",
+    "user_message": "hey",
+    "bot_reply": [
+      "Hello, Welcome to YXA School! How can I assist you today?"
+    ],
+    "matched_keywords": [
+      "hey"
+    ],
+    "score": 1
+  },
+  {
+    "timestamp": "2025-10-21T20:16:34.627987",
+    "user_message": "Hi",
+    "bot_reply": [
+      "Hello, Welcome to YXA School! How can I assist you today?"
+    ],
+    "matched_keywords": [
+      "hi"
+    ],
+    "score": 1
+  },
+  {
+    "timestamp": "2025-10-21T20:16:39.311215",
+    "user_message": "Hello",
+    "bot_reply": [
+      "Hello, Welcome to YXA School! How can I assist you today?"
+    ],
+    "matched_keywords": [
+      "hello"
+    ],
+    "score": 1
+  },
+  {
+    "timestamp": "2025-10-21T20:16:43.317558",
+    "user_message": "heeeeloooooo",
+    "bot_reply": "That\u2019s a good question! Could you give me more details?",
+    "matched_keywords": [],
+    "score": 0
+  },
+  {
+    "timestamp": "2025-10-21T20:29:58.779115",
+    "user_message": "Hi",
+    "bot_reply": [
+      "Hello, Welcome to YXA School! How can I assist you today?"
+    ],
+    "matched_keywords": [
+      "hi"
+    ],
+    "score": 1
+  },
+  {
+    "timestamp": "2025-10-21T20:30:02.264545",
+    "user_message": "saasdsaa",
+    "bot_reply": "I'm still learning, but I\u2019d love to help however I can. \ud83d\ude0a",
+    "matched_keywords": [],
+    "score": 0
+  },
+  {
+    "timestamp": "2025-10-21T20:30:05.309712",
+    "user_message": "DSADSADSA",
+    "bot_reply": "I'm not totally sure about that, but I can help with things around YXA School.",
+    "matched_keywords": [],
+    "score": 0
+  },
+  {
+    "timestamp": "2025-10-21T20:30:11.995765",
+    "user_message": "Hi",
+    "bot_reply": [
+      "Hello, Welcome to YXA School! How can I assist you today?"
+    ],
+    "matched_keywords": [
+      "hi"
+    ],
+    "score": 1
+  },
+  {
+    "timestamp": "2025-10-21T20:30:17.050639",
+    "user_message": "Heelo",
+    "bot_reply": [
+      "Hello, Welcome to YXA School! How can I assist you today?"
+    ],
+    "matched_keywords": [
+      "heelo"
+    ],
+    "score": 0.5
+  },
+  {
+    "timestamp": "2025-10-21T20:30:20.302804",
+    "user_message": "what",
+    "bot_reply": "I'm not totally sure about that, but I can help with things around YXA School.",
+    "matched_keywords": [],
+    "score": 0
+  },
+  {
+    "timestamp": "2025-10-21T20:30:26.671661",
+    "user_message": "what time is school start",
+    "bot_reply": [
+      "Classes start at 8:00 AM every weekday.",
+      "Our school day officially begins at 8 AM. Don\u2019t be late!",
+      "YXA classes start bright and early at 8:00 AM!"
+    ],
+    "matched_keywords": [
+      "time",
+      "school",
+      "start"
+    ],
+    "score": 3
+  },
+  {
+    "timestamp": "2025-10-21T20:30:30.780261",
+    "user_message": "heellooo",
+    "bot_reply": [
+      "Hello, Welcome to YXA School! How can I assist you today?"
+    ],
+    "matched_keywords": [
+      "heellooo"
+    ],
+    "score": 0.5
+  },
+  {
+    "timestamp": "2025-10-21T20:30:33.620600",
+    "user_message": "adsa",
+    "bot_reply": "I'm still learning, but I\u2019d love to help however I can. \ud83d\ude0a",
+    "matched_keywords": [],
+    "score": 0
+  },
+  {
+    "timestamp": "2025-10-21T20:30:39.387951",
+    "user_message": "uhm",
+    "bot_reply": "That\u2019s a good question! Could you give me more details?",
+    "matched_keywords": [],
+    "score": 0
+  },
+  {
+    "timestamp": "2025-10-21T20:30:47.869475",
+    "user_message": "heelooo",
+    "bot_reply": "I'm still learning, but I\u2019d love to help however I can. \ud83d\ude0a",
+    "matched_keywords": [],
+    "score": 0
+  },
+  {
+    "timestamp": "2025-10-21T20:30:50.498237",
+    "user_message": "what",
+    "bot_reply": "I'm not totally sure about that, but I can help with things around YXA School.",
+    "matched_keywords": [],
+    "score": 0
+  },
+  {
+    "timestamp": "2025-10-21T20:31:02.640091",
+    "user_message": "lunch",
+    "bot_reply": [
+      "Lunch time at the school starts at 12:00 PM."
+    ],
+    "matched_keywords": [
+      "lunch"
+    ],
+    "score": 1
+  },
+  {
+    "timestamp": "2025-10-21T20:31:07.383355",
+    "user_message": "lunch time",
+    "bot_reply": [
+      "Lunch time at the school starts at 12:00 PM."
+    ],
+    "matched_keywords": [
+      "lunch",
+      "time"
+    ],
+    "score": 2
+  },
+  {
+    "timestamp": "2025-10-21T20:48:48.246830",
+    "user_message": "Hello",
+    "bot_reply": "Hello, Welcome to YXA School! How can I assist you today?",
+    "matched_keywords": [
+      "hello"
+    ],
+    "score": 1
+  },
+  {
+    "timestamp": "2025-10-21T20:49:00.006830",
+    "user_message": "what time will school start",
+    "bot_reply": "Classes start at 8:00 AM every weekday.",
+    "matched_keywords": [
+      "time",
+      "school",
+      "start"
+    ],
+    "score": 3
+  },
+  {
+    "timestamp": "2025-10-21T20:49:06.356419",
+    "user_message": "thank you",
+    "bot_reply": "You're welcome! Is there anything else I can help you with?",
+    "matched_keywords": [
+      "thank"
+    ],
+    "score": 0.5
+  },
+  {
+    "timestamp": "2025-10-21T20:49:29.561505",
+    "user_message": "yeah i what time is wil launch start?",
+    "bot_reply": "Classes start at 8:00 AM every weekday.",
+    "matched_keywords": [
+      "time",
+      "start?"
+    ],
+    "score": 1.5
+  },
+  {
+    "timestamp": "2025-10-21T20:49:40.282041",
+    "user_message": "what time will launch start",
+    "bot_reply": "YXA classes start bright and early at 8:00 AM!",
+    "matched_keywords": [
+      "time",
+      "start"
+    ],
+    "score": 2
+  },
+  {
+    "timestamp": "2025-10-21T20:49:48.531733",
+    "user_message": "what time is launch",
+    "bot_reply": "Lunch time at the school starts at 12:00 PM.",
+    "matched_keywords": [
+      "time",
+      "launch"
+    ],
+    "score": 1.5
+  },
+  {
+    "timestamp": "2025-10-25T10:33:50.150414",
+    "user_message": "Hello",
+    "bot_reply": "Hey there! Welcome to YXA School \ud83d\ude0a How can I help you today?",
+    "matched_keywords": [
+      "hello"
+    ],
+    "score": 1
+  },
+  {
+    "timestamp": "2025-10-25T10:56:54.868684",
+    "user_message": "Hello",
+    "bot_reply": "Hello! How can I assist you today?",
+    "matched_keywords": [
+      "hello"
+    ],
+    "score": 1
+  },
+  {
+    "timestamp": "2025-10-25T11:02:52.656434",
+    "user_message": "Hello",
+    "bot_reply": "Hi! Glad you stopped by. What would you like to know about YXA?",
+    "matched_keywords": [
+      "hello"
+    ],
+    "score": 1
+  },
+  {
+    "timestamp": "2025-10-25T13:37:17.560739",
+    "user_message": "hello",
+    "bot_reply": "Hey there! Welcome to YXA School \ud83d\ude0a How can I help you today?",
+    "matched_keywords": [
+      "hello"
+    ],
+    "score": 1
+  },
+  {
+    "timestamp": "2025-10-25T13:37:33.850158",
+    "user_message": "what time will school start",
+    "bot_reply": "School dismissal is at 5:00 PM.",
+    "matched_keywords": [
+      "school"
+    ],
+    "score": 0.5
+  },
+  {
+    "timestamp": "2025-10-25T13:37:48.799459",
+    "user_message": "what time is the school start",
+    "bot_reply": "Classes end at 5 PM \u2014 time to go home! \ud83c\udfe0",
+    "matched_keywords": [
+      "school"
+    ],
+    "score": 0.5
+  },
+  {
+    "timestamp": "2025-10-25T13:37:53.252111",
+    "user_message": "wdym???",
+    "bot_reply": "Hi! Glad you stopped by. What would you like to know about YXA?",
+    "matched_keywords": "semantic",
+    "score": 0.41813597083091736
+  },
+  {
+    "timestamp": "2025-10-25T13:38:10.388871",
+    "user_message": "what time will school end",
+    "bot_reply": "School dismissal is at 5:00 PM.",
+    "matched_keywords": [
+      "school"
+    ],
+    "score": 0.5
+  },
+  {
+    "timestamp": "2025-10-25T19:11:02.182558",
+    "user_message": "hello",
+    "bot_reply": "Hey there! Welcome to YXA School \ud83d\ude0a How can I help you today?",
+    "matched_keywords": "semantic",
+    "score": 0.9999999403953552
+  },
+  {
+    "timestamp": "2025-10-25T19:11:12.677062",
+    "user_message": "can you tell what time should school start",
+    "bot_reply": "Our morning bell rings at 8:00 AM sharp!",
+    "matched_keywords": "semantic",
+    "score": 1.0000001192092896
+  },
+  {
+    "timestamp": "2025-10-25T19:11:21.052382",
+    "user_message": "thank you",
+    "bot_reply": "You're welcome! Anything else you\u2019d like to know?",
+    "matched_keywords": "semantic",
+    "score": 1.0000001192092896
+  },
+  {
+    "timestamp": "2025-10-25T19:11:32.567864",
+    "user_message": "yeah what lunch does start",
+    "bot_reply": "Classes start at 8:00 AM every weekday.",
+    "matched_keywords": "semantic",
+    "score": 1.0000001192092896
+  },
+  {
+    "timestamp": "2025-10-25T19:11:42.875386",
+    "user_message": "uhm i mean is lunch",
+    "bot_reply": "Lunch starts at 12:00 PM \u2014 don\u2019t miss it!",
+    "matched_keywords": "semantic",
+    "score": 1.0
+  },
+  {
+    "timestamp": "2025-10-25T19:11:55.830319",
+    "user_message": "what time will school end",
+    "bot_reply": "School dismissal is at 5:00 PM.",
+    "matched_keywords": "semantic",
+    "score": 1.0
+  },
+  {
+    "timestamp": "2025-10-29T10:18:07.033689",
+    "user_message": "hello",
+    "bot_reply": "Hi! Glad you stopped by. What would you like to know about YXA?",
+    "matched_keywords": "semantic",
+    "score": 0.9999999403953552
+  },
+  {
+    "timestamp": "2025-10-29T10:18:11.864358",
+    "user_message": "ok dude",
+    "bot_reply": "Hey there! Welcome to YXA School \ud83d\ude0a How can I help you today?",
+    "matched_keywords": "semantic",
+    "score": 0.7094003558158875
+  },
+  {
+    "timestamp": "2025-10-29T10:35:22.466896",
+    "user_message": "hello",
+    "bot_reply": "Hello! How can I assist you today?",
+    "matched_keywords": "semantic",
+    "score": 0.9999999403953552
+  },
+  {
+    "timestamp": "2025-10-29T10:35:39.181088",
+    "user_message": "what time is lunch",
+    "bot_reply": "Lunch starts at 12:00 PM \u2014 don\u2019t miss it!",
+    "matched_keywords": "semantic",
+    "score": 1.0
+  },
+  {
+    "timestamp": "2025-10-29T10:45:51.058903",
+    "user_message": "hello",
+    "bot_reply": "Hi! Glad you stopped by. What would you like to know about YXA?",
+    "matched_keywords": "semantic",
+    "score": 0.9999999403953552
+  },
+  {
+    "timestamp": "2025-10-29T10:48:46.721011",
+    "user_message": "yup i'm cooked",
+    "bot_reply": "Today the cafeteria serves pasta, chicken adobo, and vegetable salad \ud83e\udd57",
+    "matched_keywords": "semantic",
+    "score": 0.5305152535438538
+  },
+  {
+    "timestamp": "2025-10-29T16:33:59.786842",
+    "user_message": "hello",
+    "bot_reply": "Hi! Glad you stopped by. What would you like to know about YXA?",
+    "matched_keywords": "semantic",
+    "score": 0.9999999403953552
+  },
+  {
+    "timestamp": "2025-10-29T16:34:06.463378",
+    "user_message": "wow no text",
+    "bot_reply": "Hmm, I\u2019m not sure about that. Could you clarify your question?",
+    "matched_keywords": "semantic",
+    "score": 0.35650527477264404
+  },
+  {
+    "timestamp": "2025-10-29T16:34:22.642095",
+    "user_message": "bruh why there is no text",
+    "bot_reply": "You can grab lunch by 12:00 PM at the cafeteria!",
+    "matched_keywords": "semantic",
+    "score": 1.0
+  },
+  {
+    "timestamp": "2025-10-29T16:41:13.987692",
+    "user_message": "hello",
+    "bot_reply": "Hey there! Welcome to YXA School \ud83d\ude0a How can I help you today?",
+    "matched_keywords": "semantic",
+    "score": 0.9999999403953552
+  },
+  {
+    "timestamp": "2025-10-29T16:41:19.523699",
+    "user_message": "hellloooo",
+    "bot_reply": "Hmm, I\u2019m not sure about that. Could you clarify your question?",
+    "matched_keywords": "semantic",
+    "score": 0.43911656737327576
+  },
+  {
+    "timestamp": "2025-10-29T17:32:48.330311",
+    "user_message": "hello",
+    "bot_reply": "Hi! Glad you stopped by. What would you like to know about YXA?",
+    "matched_keywords": "semantic",
+    "score": 0.9999999403953552
+  },
+  {
+    "timestamp": "2025-10-29T17:32:53.425999",
+    "user_message": "what the fuck",
+    "bot_reply": "Classes start at 8:00 AM every weekday.",
+    "matched_keywords": "semantic",
+    "score": 1.0000001192092896
+  },
+  {
+    "timestamp": "2025-10-29T17:42:08.421170",
+    "user_message": "hello",
+    "bot_reply": "Hi! Glad you stopped by. What would you like to know about YXA?",
+    "matched_keywords": "semantic",
+    "score": 0.9999999403953552
+  },
+  {
+    "timestamp": "2025-10-29T17:42:12.229811",
+    "user_message": "shiit",
+    "bot_reply": "Hello! How can I assist you today?",
+    "matched_keywords": "semantic",
+    "score": 1.0000001192092896
+  },
+  {
+    "timestamp": "2025-10-29T17:46:16.073354",
+    "user_message": "hello",
+    "bot_reply": "Hello! How can I assist you today?",
+    "matched_keywords": "semantic",
+    "score": 0.9999999403953552
+  },
+  {
+    "timestamp": "2025-10-29T17:46:30.043604",
+    "user_message": "what time will school start",
+    "bot_reply": "Classes start at 8:00 AM every weekday.",
+    "matched_keywords": "semantic",
+    "score": 1.0000001192092896
+  },
+  {
+    "timestamp": "2025-10-29T17:46:34.759046",
+    "user_message": "thank you",
+    "bot_reply": "You're very welcome \u2014 happy to help!",
+    "matched_keywords": "semantic",
+    "score": 1.0000001192092896
+  },
+  {
+    "timestamp": "2025-10-31T20:29:41.960425",
+    "user_message": "hello",
+    "bot_reply": "Hey there! Welcome to YXA School \ud83d\ude0a How can I help you today?",
+    "matched_keywords": "semantic",
+    "score": 0.9999999403953552
+  },
+  {
+    "timestamp": "2025-10-31T20:30:23.357873",
+    "user_message": "what time will lunch start",
+    "bot_reply": "Our morning bell rings at 8:00 AM sharp!",
+    "matched_keywords": "semantic",
+    "score": 1.0000001192092896
+  }
+]

@@ -1,0 +1,61 @@
+[
+    {
+        "keywords": ["what time does class start", "when does school begin", "start of class"],
+        "answers": [
+            "Classes start at 8:00 AM every weekday.",
+            "Our morning bell rings at 8:00 AM sharp!",
+            "YXA classes begin bright and early at 8:00 AM 🌞"
+        ]
+    },
+    {
+        "keywords": ["when is lunch", "lunch schedule", "when do we eat"],
+        "answers": [
+            "Lunch starts at 12:00 PM — don’t miss it!",
+            "We eat lunch at noon 🍽️",
+            "You can grab lunch by 12:00 PM at the cafeteria!"
+        ]
+    },
+    {
+        "keywords": ["flag ceremony", "what time is the flag ceremony"],
+        "answers": [
+            "The flag ceremony starts at 7:30 AM 🇵🇭",
+            "We start the day with our flag ceremony at 7:30 AM."
+        ]
+    },
+    {
+        "keywords": ["when is dismissal", "school ends", "end of class"],
+        "answers": [
+            "School dismissal is at 5:00 PM.",
+            "Classes end at 5 PM — time to go home! 🏠"
+        ]
+    },
+    {
+        "keywords": ["library", "library hours", "library schedule"],
+        "answers": [
+            "The library is open from 8 AM to 8 PM on weekdays, and 9 AM to 5 PM on weekends 📚"
+        ]
+    },
+    {
+        "keywords": ["cafeteria", "menu", "food", "today's lunch"],
+        "answers": [
+            "Today the cafeteria serves pasta, chicken adobo, and vegetable salad 🥗",
+            "On the menu today: pasta, adobo, and some fresh salad!"
+        ]
+    },
+    {
+        "keywords": ["hello", "good morning", "hi", "hey", "good afternoon"],
+        "answers": [
+            "Hey there! Welcome to YXA School 😊 How can I help you today?",
+            "Hi! Glad you stopped by. What would you like to know about YXA?",
+            "Hello! How can I assist you today?"
+        ]
+    },
+    {
+        "keywords": ["thank you", "thanks", "thankyou"],
+        "answers": [
+            "You're welcome! Anything else you’d like to know?",
+            "No problem! 😊 Need help with something else?",
+            "You're very welcome — happy to help!"
+        ]
+    }
+]
