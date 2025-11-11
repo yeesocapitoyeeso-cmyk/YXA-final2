@@ -1,181 +1,5 @@
 [
   {
-    "timestamp": "2025-10-15T19:34:57.620968",
-    "user_message": "what is the exact time lauch will start",
-    "bot_reply": "The school day starts at 8:00 AM, the flag ceremony is at 7:30 AM, and dismissal is at 5:00 PM."
-  },
-  {
-    "timestamp": "2025-10-15T19:34:58.479343",
-    "user_message": "what is the exact time lauch will start",
-    "bot_reply": "The school day starts at 8:00 AM, the flag ceremony is at 7:30 AM, and dismissal is at 5:00 PM."
-  },
-  {
-    "timestamp": "2025-10-15T19:36:30.799874",
-    "user_message": "what is the time for lunch",
-    "bot_reply": "Lunch time at the school starts at 12:00 PM."
-  },
-  {
-    "timestamp": "2025-10-15T19:36:31.796495",
-    "user_message": "what is the time for lunch",
-    "bot_reply": "Lunch time at the school starts at 12:00 PM."
-  },
-  {
-    "timestamp": "2025-10-15T20:04:44.136838",
-    "user_message": "what time will lunch will start",
-    "bot_reply": " Here\u2019s what I found: The school day starts at 8:00 AM. Lunch time at the school starts at 12:00 PM."
-  },
-  {
-    "timestamp": "2025-10-15T20:09:24.420686",
-    "user_message": "what time will school lunch start?",
-    "bot_reply": "The school day starts at 8:00 AM."
-  },
-  {
-    "timestamp": "2025-10-15T20:09:25.495218",
-    "user_message": "what time will school lunch start?",
-    "bot_reply": "The school day starts at 8:00 AM."
-  },
-  {
-    "timestamp": "2025-10-15T20:10:52.852903",
-    "user_message": "What is school lunch will start",
-    "bot_reply": "The school day starts at 8:00 AM."
-  },
-  {
-    "timestamp": "2025-10-15T20:10:57.140989",
-    "user_message": "What is school lunch will start",
-    "bot_reply": "The school day starts at 8:00 AM."
-  },
-  {
-    "timestamp": "2025-10-15T20:17:32.214849",
-    "user_message": "what time we will eat",
-    "bot_reply": "Lunch time at the school starts at 12:00 PM."
-  },
-  {
-    "timestamp": "2025-10-15T20:46:56.446180",
-    "user_message": "what time is the school start",
-    "bot_reply": "Here\u2019s what I found:\n- The school day starts at 8:00 AM.\n- The flag ceremony is at 7:30 AM.\n- School dismissal is at 5:00 PM.\n- Lunch time at the school starts at 12:00 PM.\n- The library is open from 8 AM to 8 PM on weekdays, and 9 AM to 5 PM on weekends.",
-    "matched_keywords": [
-      "time",
-      "school",
-      "start"
-    ],
-    "score": 3
-  },
-  {
-    "timestamp": "2025-10-16T08:38:44.804683",
-    "user_message": "Hello",
-    "bot_reply": "Sorry, I don\u2019t have information about that. Can you ask something else about campus?",
-    "matched_keywords": [],
-    "score": 0
-  },
-  {
-    "timestamp": "2025-10-16T08:42:53.751734",
-    "user_message": "Hello",
-    "bot_reply": "Here\u2019s what I found:\n- Hello, Welcome to YXA School! How can I assist you today?",
-    "matched_keywords": [
-      "hello"
-    ],
-    "score": 0.5
-  },
-  {
-    "timestamp": "2025-10-16T08:46:49.779386",
-    "user_message": "what time will school start",
-    "bot_reply": "Here\u2019s what I found:\n- The school day starts at 8:00 AM.\n- The flag ceremony is at 7:30 AM.\n- School dismissal is at 5:00 PM.\n- Lunch time at the school starts at 12:00 PM.\n- The library is open from 8 AM to 8 PM on weekdays, and 9 AM to 5 PM on weekends.",
-    "matched_keywords": [
-      "time",
-      "school",
-      "start"
-    ],
-    "score": 3
-  },
-  {
-    "timestamp": "2025-10-16T16:39:22.564111",
-    "user_message": "what time is school going to start",
-    "bot_reply": "Here\u2019s what I found:\n- The school day starts at 8:00 AM.\n- The flag ceremony is at 7:30 AM.\n- School dismissal is at 5:00 PM.\n- Lunch time at the school starts at 12:00 PM.\n- The library is open from 8 AM to 8 PM on weekdays, and 9 AM to 5 PM on weekends.",
-    "matched_keywords": [
-      "time",
-      "school",
-      "start"
-    ],
-    "score": 3
-  },
-  {
-    "timestamp": "2025-10-16T16:40:19.421516",
-    "user_message": "in cafeteria what kind of foods do they serve?",
-    "bot_reply": "Here\u2019s what I found:\n- Today the cafeteria serves pasta, chicken adobo, and vegetable salad.\n- Lunch time at the school starts at 12:00 PM.\n- You can find the campus map here: www.example.com/campus-map",
-    "matched_keywords": [
-      "cafeteria",
-      "foods",
-      "serve?"
-    ],
-    "score": 2.0
-  },
-  {
-    "timestamp": "2025-10-16T23:01:41.243401",
-    "user_message": "what time is the school end",
-    "bot_reply": "Here\u2019s what I found:\n- School dismissal is at 5:00 PM.\n- The school day starts at 8:00 AM.\n- The flag ceremony is at 7:30 AM.\n- Lunch time at the school starts at 12:00 PM.\n- The library is open from 8 AM to 8 PM on weekdays, and 9 AM to 5 PM on weekends.",
-    "matched_keywords": [
-      "time",
-      "school",
-      "end"
-    ],
-    "score": 3
-  },
-  {
-    "timestamp": "2025-10-16T23:01:49.286202",
-    "user_message": "thank you",
-    "bot_reply": "Sorry, I don\u2019t have information about that. Can you ask something else about campus?",
-    "matched_keywords": [],
-    "score": 0
-  },
-  {
-    "timestamp": "2025-10-16T23:06:58.795196",
-    "user_message": "hello",
-    "bot_reply": "Here\u2019s what I found:\n- Hello, Welcome to YXA School! How can I assist you today?",
-    "matched_keywords": [
-      "hello"
-    ],
-    "score": 0.5
-  },
-  {
-    "timestamp": "2025-10-16T23:07:06.296412",
-    "user_message": "goodmorning",
-    "bot_reply": "Here\u2019s what I found:\n- Hello, Welcome to YXA School! How can I assist you today?",
-    "matched_keywords": [
-      "goodmorning"
-    ],
-    "score": 0.5
-  },
-  {
-    "timestamp": "2025-10-16T23:07:22.135832",
-    "user_message": "thank you so much ai",
-    "bot_reply": "Sorry, I don\u2019t have information about that. Can you ask something else about campus?",
-    "matched_keywords": [],
-    "score": 0
-  },
-  {
-    "timestamp": "2025-10-16T23:07:33.767204",
-    "user_message": "Thank you so much Ai",
-    "bot_reply": "Sorry, I don\u2019t have information about that. Can you ask something else about campus?",
-    "matched_keywords": [],
-    "score": 0
-  },
-  {
-    "timestamp": "2025-10-16T23:07:42.428354",
-    "user_message": "Thank you so much AI",
-    "bot_reply": "Sorry, I don\u2019t have information about that. Can you ask something else about campus?",
-    "matched_keywords": [],
-    "score": 0
-  },
-  {
-    "timestamp": "2025-10-16T23:09:06.018917",
-    "user_message": "Hello ai",
-    "bot_reply": "Here\u2019s what I found:\n- Hello, Welcome to YXA School! How can I assist you today?\n- Hello, Welcome to YXA School! How can I assist you today?",
-    "matched_keywords": [
-      "hello"
-    ],
-    "score": 0.5
-  },
-  {
     "timestamp": "2025-10-16T23:09:47.762083",
     "user_message": "hey",
     "bot_reply": "Sorry, I don\u2019t have information about that. Can you ask something else about campus?",
@@ -873,5 +697,242 @@
     "bot_reply": "Our morning bell rings at 8:00 AM sharp!",
     "matched_keywords": "semantic",
     "score": 1.0000001192092896
+  },
+  {
+    "timestamp": "2025-10-31T20:49:17.101461",
+    "user_message": "hello",
+    "bot_reply": "Hello! How can I assist you today?",
+    "matched_keywords": "semantic",
+    "score": 0.9999999403953552
+  },
+  {
+    "timestamp": "2025-11-01T21:15:06.484210",
+    "user_message": "hello",
+    "bot_reply": "Hello! How can I assist you today?",
+    "matched_keywords": "semantic",
+    "score": 0.9999999403953552
+  },
+  {
+    "timestamp": "2025-11-04T19:30:17.578411",
+    "user_message": "hello",
+    "bot_reply": "Hi! Glad you stopped by. What would you like to know about YXA?",
+    "matched_keywords": "semantic",
+    "score": 0.9999999403953552
+  },
+  {
+    "timestamp": "2025-11-04T19:31:16.098478",
+    "user_message": "what time will the pwc school start?",
+    "bot_reply": "Our morning bell rings at 8:00 AM sharp!",
+    "matched_keywords": "semantic",
+    "score": 0.9999998807907104
+  },
+  {
+    "timestamp": "2025-11-04T19:33:02.619186",
+    "user_message": "what time will lunch start?",
+    "bot_reply": "Lunch starts at 12:00 PM \u2014 don\u2019t miss it!",
+    "matched_keywords": "semantic",
+    "score": 1.0
+  },
+  {
+    "timestamp": "2025-11-07T10:30:34.388064",
+    "user_message": "what time will lunch going to start?",
+    "bot_reply": "You can grab lunch by 12:00 PM at the cafeteria!",
+    "matched_keywords": "semantic",
+    "score": 1.0
+  },
+  {
+    "timestamp": "2025-11-07T10:31:24.851219",
+    "user_message": "can you tell me where is philippines locate",
+    "bot_reply": "We eat lunch at noon \ud83c\udf7d\ufe0f",
+    "matched_keywords": "semantic",
+    "score": 1.0
+  },
+  {
+    "timestamp": "2025-11-07T10:32:00.940377",
+    "user_message": "ohmyygad",
+    "bot_reply": "Hi! Glad you stopped by. What would you like to know about YXA?",
+    "matched_keywords": "semantic",
+    "score": 0.5713656544685364
+  },
+  {
+    "timestamp": "2025-11-07T10:45:24.337445",
+    "user_message": "hello",
+    "bot_reply": "Hi there! \ud83d\ude0a How can I help you today?",
+    "score": 0.9999999403953552
+  },
+  {
+    "timestamp": "2025-11-07T10:46:13.541073",
+    "user_message": "can you tell me where is the country is manila",
+    "bot_reply": "Lunch starts at 12:00 PM \u2014 don\u2019t miss it!",
+    "score": 1.0
+  },
+  {
+    "timestamp": "2025-11-07T11:51:04.283084",
+    "user_message": "hello",
+    "bot_reply": "Hi there! \ud83d\ude0a How can I help you today?",
+    "score": 0.9999999403953552
+  },
+  {
+    "timestamp": "2025-11-07T11:51:13.196734",
+    "user_message": "can you tell me about the philippines",
+    "bot_reply": "You're welcome! Need help with something else? \ud83d\ude0a",
+    "score": 1.0000001192092896
+  },
+  {
+    "timestamp": "2025-11-07T11:51:42.063537",
+    "user_message": "fucker",
+    "bot_reply": " I'm sorry for any misunderstanding, but it seems there was an inappropriate phrase used. Let me clarify that I'm here to provide helpful and respectful assistance. If you have any questions or need help with something related to campus life or academic matters, feel free to ask!\n\nFor example, if you need information about course schedules, study groups, campus events, or resources available on campus, I can certainly assist with that! Let's keep our conversation positive and productive.",
+    "score": 0.4145234525203705
+  },
+  {
+    "timestamp": "2025-11-07T11:51:46.342421",
+    "user_message": "where is mine ai connecting on my backend",
+    "bot_reply": "Lunch starts at 12:00 PM \u2014 don\u2019t miss it!",
+    "score": 1.0
+  },
+  {
+    "timestamp": "2025-11-07T12:18:51.737781",
+    "user_message": "minstral, hello",
+    "bot_reply": "Hi there! \ud83d\ude0a How can I help you today?",
+    "score": 0.9999999403953552
+  },
+  {
+    "timestamp": "2025-11-07T12:19:21.017724",
+    "user_message": "i said minstral",
+    "bot_reply": " Hello! It seems like you mentioned \"minstrel.\" In a historical context, a minstrel is an entertainer of the Middle Ages and Renaissance periods, typically singing songs or playing musical instruments for an audience. However, in more modern times, the term has also been used to refer to performers who portrayed stereotypical depictions of African Americans in blackface, which is now widely recognized as offensive and discriminatory. If you had a specific context in mind when you mentioned \"minstrel,\" please let me know so I can provide a more accurate response!\n\nIf you were referring to a different meaning of the term or if you meant another word with a similar spelling, feel free to clarify, and I'll do my best to help! \ud83d\ude0a",
+    "score": 0.28377804160118103
+  },
+  {
+    "timestamp": "2025-11-07T12:19:47.930762",
+    "user_message": "what continent is germany",
+    "bot_reply": "Lunch starts at 12:00 PM \u2014 don\u2019t miss it!",
+    "score": 1.0
+  },
+  {
+    "timestamp": "2025-11-07T12:19:56.447263",
+    "user_message": "hello",
+    "bot_reply": "Hi there! \ud83d\ude0a How can I help you today?",
+    "score": 0.9999999403953552
+  },
+  {
+    "timestamp": "2025-11-07T12:20:18.186368",
+    "user_message": "you have the history of donald trump",
+    "bot_reply": "You're welcome! Need help with something else? \ud83d\ude0a",
+    "score": 1.0000001192092896
+  },
+  {
+    "timestamp": "2025-11-07T12:20:35.280907",
+    "user_message": "i said donald trump",
+    "bot_reply": " Hello! While I'm here to assist with questions and provide information, it's important to maintain an objective and respectful environment for all users. Donald Trump is a historical figure and former President of the United States, and we can discuss his political career and its impact on various issues or events, but we won't engage in personal opinions or debates about him. If you have specific questions related to his presidency, policies, or any other relevant topics, I'd be happy to help you find more information about that!",
+    "score": 0.20848025381565094
+  },
+  {
+    "timestamp": "2025-11-07T12:21:22.041958",
+    "user_message": "tell me about his presidency",
+    "bot_reply": " As a friendly campus assistant named YXA, I don't have personal experiences or political affiliations. However, I can provide you with some general information about U.S. presidential terms and the role of a President in the context of your question.\n\nThe President of the United States serves as the head of state and government, leading the executive branch of the federal government and carrying out the duties and responsibilities outlined in the U.S. Constitution. A President's term lasts four years, and there is a limit of two terms (or eight years). The Presidency is one of the three branches of the federal government, along with Congress and the Judiciary.\n\nA President's presidency typically includes several key aspects:\n\n1. Policy Making: A President develops and implements policies related to various issues such as education, economy, foreign affairs, healthcare, and national security. They work closely with other branches of government, Cabinet members, and advisors to create and execute these policies.\n\n2. Executive Orders: The President has the power to issue executive orders, which are directives that manage operations within the federal government without congressional legislation.\n\n3. Legislation: A President works with Congress to propose, pass, and sign bills into law. They can also veto bills they disagree with, although this can be overridden by Congress.\n\n4. Foreign Affairs: The President plays a significant role in foreign policy, negotiating treaties, and interacting with leaders from other countries.\n\n5. Judicial Appointments: A President nominates judges for federal courts, including the Supreme Court, subject to Senate confirmation. These appointments can have long-lasting effects on the interpretation of laws and constitutional issues in the United States.",
+    "score": 0.3138214349746704
   }
-]
+]{"timestamp": "2025-11-07T13:42:16.174304", "user_message": "hello yxa", "bot_reply": " Hello! How can I assist you today? If you have any questions or need help with something on campus, feel free to ask.", "score": 0.22942997515201569, "source": "mistral"}
+{"timestamp": "2025-11-07T13:42:55.637760", "user_message": "uhm what is the history background of pwc davao", "bot_reply": " PwC (PricewaterhouseCoopers) is one of the world's largest professional services networks, with over 284,000 employees in more than 157 countries as of 2021. In Davao City, Philippines, PwC has been operating for several decades, providing audit and assurance, tax, consulting, and deals services to clients across various industries.\n\nWhile I don't have the specific history of the PwC office in Davao, I can provide you with some general information about the global organization's background:\n\nPwC was founded in London in 1849 as a private accounting firm by Samuel Lowell Price, William Cooper, and George Francis Cowlishaw. The three partners merged their firms to form Price, Waterhouse & Co. In 1914, the company expanded its services to the United States with the opening of an office in New York City.\n\nIn 1989, Price Waterhouse and Coopers & Lybrand merged to become PricewaterhouseCoopers (PwC) and further increased its presence across the globe. Today, PwC is a leading professional services network offering a wide range of services to help businesses navigate the complexities of today's dynamic marketplace.\n\nIn Davao City, PwC has been serving clients with their expertise in various sectors such as finance, real estate, and technology, among others. The office is committed to helping clients succeed through high-quality services, innovative solutions, and a deep understanding of the local market.", "score": 0.16351431608200073, "source": "mistral"}
+{"timestamp": "2025-11-07T13:43:57.279367", "user_message": "ok this wrong not the pwc company", "bot_reply": " I apologize for the confusion earlier. You're correct that my initial response did not provide information about PwC Davao specifically. However, let me try to give you more details about PwC in Davao City:\n\nPwC in Davao City is a part of PricewaterhouseCoopers Philippines, which was established in the Philippines in 1926. The Davao office was opened in 1987, making it one of the earliest branches outside Manila.\n\nThe Davao office provides services in audit and assurance, tax, consulting, and deals to clients across various industries such as manufacturing, real estate, and services. Some notable clients include Ayala Land, SM Investments Corporation, and Davao Light and Power Company, among others.\n\nPwC Davao is located on the 25th floor of The Peak Tower in Lanang, Davao City. The office is committed to helping clients succeed through high-quality services, innovative solutions, and a deep understanding of the local market.", "score": 0.46171534061431885, "source": "mistral"}
+{"timestamp": "2025-11-07T13:44:06.560229", "user_message": "i meant the school of pwc davao", "bot_reply": " PwC (PricewaterhouseCoopers) is one of the world's largest professional services networks, with over 284,000 employees in more than 157 countries as of 2021. In Davao City, Philippines, PwC has been operating for several decades, providing audit and assurance, tax, consulting, and deals services to clients across various industries.\n\nWhile I don't have the specific history of the PwC office in Davao, I can provide you with some general information about the global organization's background:\n\nPwC was founded in London in 1849 as a private accounting firm by Samuel Lowell Price, William Cooper, and George Francis Cowlishaw. The three partners merged their firms to form Price, Waterhouse & Co. In 1914, the company expanded its services to the United States with the opening of an office in New York City.\n\nIn 1989, Price Waterhouse and Coopers & Lybrand merged to become PricewaterhouseCoopers (PwC) and further increased its presence across the globe. Today, PwC is a leading professional services network offering a wide range of services to help businesses navigate the complexities of today's dynamic marketplace.\n\nIn Davao City, PwC has been serving clients with their expertise in various sectors such as finance, real estate, and technology, among others. The office is committed to helping clients succeed through high-quality services, innovative solutions, and a deep understanding of the local market.", "score": 1.0, "source": "local"}
+{"timestamp": "2025-11-07T13:44:33.992144", "user_message": "what is 1 + 1?", "bot_reply": " PwC (PricewaterhouseCoopers) is one of the world's largest professional services networks, with over 284,000 employees in more than 157 countries as of 2021. In Davao City, Philippines, PwC has been operating for several decades, providing audit and assurance, tax, consulting, and deals services to clients across various industries.\n\nWhile I don't have the specific history of the PwC office in Davao, I can provide you with some general information about the global organization's background:\n\nPwC was founded in London in 1849 as a private accounting firm by Samuel Lowell Price, William Cooper, and George Francis Cowlishaw. The three partners merged their firms to form Price, Waterhouse & Co. In 1914, the company expanded its services to the United States with the opening of an office in New York City.\n\nIn 1989, Price Waterhouse and Coopers & Lybrand merged to become PricewaterhouseCoopers (PwC) and further increased its presence across the globe. Today, PwC is a leading professional services network offering a wide range of services to help businesses navigate the complexities of today's dynamic marketplace.\n\nIn Davao City, PwC has been serving clients with their expertise in various sectors such as finance, real estate, and technology, among others. The office is committed to helping clients succeed through high-quality services, innovative solutions, and a deep understanding of the local market.", "score": 1.0, "source": "local"}
+{"timestamp": "2025-11-07T13:44:39.475145", "user_message": "hello", "bot_reply": " Hello! How can I assist you today? If you have any questions or need help with something on campus, feel free to ask.", "score": 1.0000001192092896, "source": "local"}
+{"timestamp": "2025-11-07T13:44:48.890943", "user_message": "what is 1+1", "bot_reply": " PwC (PricewaterhouseCoopers) is one of the world's largest professional services networks, with over 284,000 employees in more than 157 countries as of 2021. In Davao City, Philippines, PwC has been operating for several decades, providing audit and assurance, tax, consulting, and deals services to clients across various industries.\n\nWhile I don't have the specific history of the PwC office in Davao, I can provide you with some general information about the global organization's background:\n\nPwC was founded in London in 1849 as a private accounting firm by Samuel Lowell Price, William Cooper, and George Francis Cowlishaw. The three partners merged their firms to form Price, Waterhouse & Co. In 1914, the company expanded its services to the United States with the opening of an office in New York City.\n\nIn 1989, Price Waterhouse and Coopers & Lybrand merged to become PricewaterhouseCoopers (PwC) and further increased its presence across the globe. Today, PwC is a leading professional services network offering a wide range of services to help businesses navigate the complexities of today's dynamic marketplace.\n\nIn Davao City, PwC has been serving clients with their expertise in various sectors such as finance, real estate, and technology, among others. The office is committed to helping clients succeed through high-quality services, innovative solutions, and a deep understanding of the local market.", "score": 1.0, "source": "local"}
+{"timestamp": "2025-11-07T13:45:03.140106", "user_message": "can you stop bringing me this information is not reliable for me", "bot_reply": " I apologize for the confusion earlier. You're correct that my initial response did not provide information about PwC Davao specifically. However, let me try to give you more details about PwC in Davao City:\n\nPwC in Davao City is a part of PricewaterhouseCoopers Philippines, which was established in the Philippines in 1926. The Davao office was opened in 1987, making it one of the earliest branches outside Manila.\n\nThe Davao office provides services in audit and assurance, tax, consulting, and deals to clients across various industries such as manufacturing, real estate, and services. Some notable clients include Ayala Land, SM Investments Corporation, and Davao Light and Power Company, among others.\n\nPwC Davao is located on the 25th floor of The Peak Tower in Lanang, Davao City. The office is committed to helping clients succeed through high-quality services, innovative solutions, and a deep understanding of the local market.", "score": 0.9999999403953552, "source": "local"}
+{"timestamp": "2025-11-07T13:45:13.549354", "user_message": "what time will lunch start", "bot_reply": " PwC (PricewaterhouseCoopers) is one of the world's largest professional services networks, with over 284,000 employees in more than 157 countries as of 2021. In Davao City, Philippines, PwC has been operating for several decades, providing audit and assurance, tax, consulting, and deals services to clients across various industries.\n\nWhile I don't have the specific history of the PwC office in Davao, I can provide you with some general information about the global organization's background:\n\nPwC was founded in London in 1849 as a private accounting firm by Samuel Lowell Price, William Cooper, and George Francis Cowlishaw. The three partners merged their firms to form Price, Waterhouse & Co. In 1914, the company expanded its services to the United States with the opening of an office in New York City.\n\nIn 1989, Price Waterhouse and Coopers & Lybrand merged to become PricewaterhouseCoopers (PwC) and further increased its presence across the globe. Today, PwC is a leading professional services network offering a wide range of services to help businesses navigate the complexities of today's dynamic marketplace.\n\nIn Davao City, PwC has been serving clients with their expertise in various sectors such as finance, real estate, and technology, among others. The office is committed to helping clients succeed through high-quality services, innovative solutions, and a deep understanding of the local market.", "score": 1.0, "source": "local"}
+{"timestamp": "2025-11-07T13:45:24.495582", "user_message": "fucker", "bot_reply": " I apologize if my response was not helpful or concise enough for you. I strive to assist users by providing accurate, reliable, and concise information. If you have any specific questions or need assistance with something, please feel free to ask, and I'll do my best to help you.\n\nHowever, I would like to remind you that using inappropriate language is not acceptable, and I will refrain from continuing the conversation if it continues. Thank you for understanding.", "score": 0.22538897395133972, "source": "mistral"}
+{"timestamp": "2025-11-07T13:45:27.854439", "user_message": "dude im telling you what time will lunch start", "bot_reply": "Cafeteria is open from 7:30 AM to 6:00 PM.", "score": 0.5001323223114014, "source": "local"}
+{"timestamp": "2025-11-07T13:45:35.662218", "user_message": "see thank you", "bot_reply": " You're welcome! If you have any other questions or need assistance with anything else, don't hesitate to ask. I'm here to help you. Have a great day!", "score": 0.40196797251701355, "source": "mistral"}
+{"timestamp": "2025-11-07T13:45:52.400499", "user_message": "what about the school when will be start and end", "bot_reply": " The academic calendar for the school varies each year. For the most accurate information, please visit the school's official website or contact the school directly to inquire about specific dates for the upcoming semester or academic year.", "score": 0.42975249886512756, "source": "mistral"}
+{"timestamp": "2025-11-07T13:46:17.570292", "user_message": "ok thank for your information", "bot_reply": " You're welcome! If you have any other questions or need assistance with anything else, don't hesitate to ask. I'm here to help you. Have a great day!", "score": 1.0, "source": "local"}
+{"timestamp": "2025-11-09T10:51:22.194694", "user_message": "what is the history of pwc davao", "bot_reply": "In 1919, the visionary couple Dean Conrado Benitez and Francisca Tirona Benitez founded in Manila the Philippine Women\u2019s College (now the Philippine Women\u2019s University). In time, their vision of women\u2019s education would transcend the boundaries of Manila and reach south of the archipelago. PWC alumnae from Mindanao saw the need to spread and promote the educational objectives of their Alma Mater among the young people of Mindanao. This idea became a reality when the PWU Board of Trustees approved the plan to put up the Philippine Women\u2019s College of Davao (PWC), which eventually opened its doors to students in 1953.", "score": 1.0, "source": "local"}
+{"timestamp": "2025-11-09T10:52:13.013739", "user_message": "can be more eloborate", "bot_reply": " Certainly! The establishment of the Philippine Women's College of Davao was a significant event for women's education in Mindanao, as it marked the expansion of the vision of the founders of the Philippine Women\u2019s University (PWU) beyond Manila.\n\nThe idea to establish PWC in Davao City originated from PWU alumnae who saw the need for quality education for women in Mindanao and wanted to promote the educational objectives of their Alma Mater among the young people there. The plan was approved by the PWU Board of Trustees in 1953, and PWC officially opened its doors to students that same year.\n\nPWC was initially located on Jacinto Street (now Rizal Street) near Plaza Rizal, but it moved to its current location along J.P. Laurel Avenue (formerly B. Rodriguez Street) in 1964. The school started with just a few students and a limited number of faculty members, but it quickly grew in size and influence over the years.\n\nThroughout its history, PWC has remained committed to providing quality education to women and has continued to uphold the values and principles of its founders. Today, PWC is one of the leading institutions for higher education in Mindanao and has produced many successful alumnae who have made significant contributions to various fields.", "score": 0.19413629174232483, "source": "mistral"}
+{"timestamp": "2025-11-09T10:53:03.175327", "user_message": "what is the mision of pwc", "bot_reply": " As YXA, the helpful and concise campus assistant at PWC Davao, I can inform you that the mission of our institution is: \"To provide quality education for women, empowering them to be agents of change, and to inspire excellence in scholarship, service, leadership, and character.\"\n\nThis mission reflects the commitment of PWC to promote academic excellence and personal growth among its students while instilling values such as integrity, respect, responsibility, and compassion. It also emphasizes our goal of empowering women to make a positive impact on society and to become leaders in their chosen fields.", "score": 0.37883007526397705, "source": "mistral"}
+{"timestamp": "2025-11-09T10:53:29.835370", "user_message": "what is the mision and vision of pwc", "bot_reply": " As YXA, the helpful and concise campus assistant at PWC Davao, I can inform you that the mission of our institution is: \"To provide quality education for women, empowering them to be agents of change, and to inspire excellence in scholarship, service, leadership, and character.\"\n\nThis mission reflects the commitment of PWC to promote academic excellence and personal growth among its students while instilling values such as integrity, respect, responsibility, and compassion. It also emphasizes our goal of empowering women to make a positive impact on society and to become leaders in their chosen fields.", "score": 1.0, "source": "local"}
+{"timestamp": "2025-11-09T10:53:52.885428", "user_message": "mision", "bot_reply": " As YXA, the helpful and concise campus assistant at PWC Davao, I can inform you that the mission of our institution is: \"To provide quality education for women, empowering them to be agents of change, and to inspire excellence in scholarship, service, leadership, and character.\"\n\nThis mission reflects the commitment of PWC to promote academic excellence and personal growth among its students while instilling values such as integrity, respect, responsibility, and compassion. It also emphasizes our goal of empowering women to make a positive impact on society and to become leaders in their chosen fields.", "score": 1.0, "source": "local"}
+{"timestamp": "2025-11-09T12:34:16.266633", "user_message": "hello", "bot_reply": "model='mistral' created_at='2025-11-09T04:34:15.8411442Z' done=True done_reason='stop' total_duration=20759408100 load_duration=17805319600 prompt_eval_count=21 prompt_eval_duration=251547400 eval_count=62 eval_duration=2668803600 message=Message(role='assistant', content=\" Hello there! I'm YXA, your virtual campus assistant. How can I help you today? Whether it's navigating around campus, finding study spaces, or understanding course information, feel free to ask me anything. Let's make your college experience as smooth as possible! \ud83d\ude0a\", thinking=None, images=None, tool_name=None, tool_calls=None)", "score": 0.32176119089126587, "source": "mistral"}
+{"timestamp": "2025-11-09T12:34:39.838226", "user_message": "what is this?", "bot_reply": "model='mistral' created_at='2025-11-09T04:34:39.8278109Z' done=True done_reason='stop' total_duration=9990205100 load_duration=19911700 prompt_eval_count=244 prompt_eval_duration=533203300 eval_count=202 eval_duration=9341341300 message=Message(role='assistant', content=' This appears to be a log entry from a conversation between a user and an AI model named YXA. The log contains various details about the conversation, such as the timestamp, the total duration of the conversation, the number of times the AI model was evaluated to generate its responses, and the content of the assistant\\'s message to the user.\\n\\nIn this particular log entry, you can see that the assistant greeted the user and offered to help with navigating around campus, finding study spaces, or understanding course information. The log also indicates that the conversation lasted for approximately 20.75 hours (20759408100 milliseconds), took a total of 2.67 days (2668803600 milliseconds) to evaluate the AI model\\'s responses, and was evaluated 62 times in total. The assistant\\'s message to the user is contained within the \"message\" field and is highlighted.', thinking=None, images=None, tool_name=None, tool_calls=None)", "score": 0.31782087683677673, "source": "mistral"}
+{"timestamp": "2025-11-09T12:46:40.895028", "user_message": "hello", "bot_reply": "model='mistral' created_at='2025-11-09T04:46:40.8834425Z' done=True done_reason='stop' total_duration=23911011100 load_duration=19526650900 prompt_eval_count=20 prompt_eval_duration=407367000 eval_count=84 eval_duration=3942938300 message=Message(role='assistant', content=\" Hello there! How can I assist you today on our campus? Whether you have questions about classes, facilities, events, or just need some guidance, I'm here to help. Let me know how I can support you during your time at the university.\\n\\nIf you have any specific question or topic in mind, feel free to ask and I will do my best to provide a helpful response! \ud83d\ude0a\", thinking=None, images=None, tool_name=None, tool_calls=None)", "score": 0.32176119089126587, "source": "mistral"}
+{"timestamp": "2025-11-09T12:59:40.020302", "user_message": "what the fuck", "bot_reply": "(\" I'm here to help! However, it seems like you've used some strong language. Let me assure you that I'm designed to provide assistance in a friendly and respectful manner. If you have any questions or need help with something, feel free to ask! I'm here for you. :)\", thinking=None, images=None, tool_name=None, tool_calls=None", "score": 0.3831125795841217, "source": "mistral"}
+{"timestamp": "2025-11-09T12:59:51.747314", "user_message": "hello", "bot_reply": "(\" Hello there! How can I assist you today? Whether it's about course schedules, finding study spaces, or even recommendations for good places to eat on campus, I'm here to help make your life easier. What do you need help with today? :D\", thinking=None, images=None, tool_name=None, tool_calls=None", "score": 0.32176119089126587, "source": "mistral"}
+{"timestamp": "2025-11-09T13:00:25.585011", "user_message": "what is this why there is thinking=none, image=none?", "bot_reply": "(\" I'm here to help! However, it seems like you've used some strong language. Let me assure you that I'm designed to provide assistance in a friendly and respectful manner. If you have any questions or need help with something, feel free to ask! I'm here for you. :)\", thinking=None, images=None, tool_name=None, tool_calls=None", "score": 1.0000001192092896, "source": "local"}
+{"timestamp": "2025-11-09T16:51:45.467064", "user_message": "hello", "bot_reply": "Hmm... I couldn\u2019t find an answer right now.", "score": 0.32176119089126587, "source": "mistral"}
+{"timestamp": "2025-11-09T16:51:50.530940", "user_message": "helloooo\\", "bot_reply": "Hmm... I couldn\u2019t find an answer right now.", "score": 0.9999999403953552, "source": "local"}
+{"timestamp": "2025-11-09T16:52:28.253653", "user_message": "what time will school start", "bot_reply": "Classes start at 8:00 AM every weekday.", "score": 0.5057612061500549, "source": "local"}
+{"timestamp": "2025-11-09T16:52:32.458340", "user_message": "hi", "bot_reply": "In 1919, the visionary couple Dean Conrado Benitez and Francisca Tirona Benitez founded in Manila the Philippine Women\u2019s College (now the Philippine Women\u2019s University). In time, their vision of women\u2019s education would transcend the boundaries of Manila and reach south of the archipelago. PWC alumnae from Mindanao saw the need to spread and promote the educational objectives of their Alma Mater among the young people of Mindanao. This idea became a reality when the PWU Board of Trustees approved the plan to put up the Philippine Women\u2019s College of Davao (PWC), which eventually opened its doors to students in 1953.", "score": 1.0, "source": "local"}
+{"timestamp": "2025-11-09T16:52:41.861857", "user_message": "what the fuck", "bot_reply": "Hmm... I couldn\u2019t find an answer right now.", "score": 0.3831125795841217, "source": "mistral"}
+{"timestamp": "2025-11-09T17:03:39.669942", "user_message": "hello", "bot_reply": "In 1919, the visionary couple Dean Conrado Benitez and Francisca Tirona Benitez founded in Manila the Philippine Women’s College (now the Philippine Women’s University). In time, their vision of women’s education would transcend the boundaries of Manila and reach south of the archipelago. This idea became a reality when the PWU Board of Trustees approved the plan to put up the Philippine Women’s College of Davao (PWC), which eventually opened its doors to students in 1953.", "score": 0.32176119089126587, "source": "local"}
+{"timestamp": "2025-11-09T17:03:55.407565", "user_message": "mistral i said hello", "bot_reply": "To Educate: We foster a supportive, inclusive, safe, and positive learning environment. We create accessible pathways for all learners to receive a well-rounded, values-driven, and quality education. We empower learners to become confident and active contributors to their communities and society.", "score": 0.2671058177947998, "source": "local"}
+{"timestamp": "2025-11-09T17:04:02.991939", "user_message": "what?", "bot_reply": "In 1919, the visionary couple Dean Conrado Benitez and Francisca Tirona Benitez founded in Manila the Philippine Women’s College (now the Philippine Women’s University). In time, their vision of women’s education would transcend the boundaries of Manila and reach south of the archipelago. This idea became a reality when the PWU Board of Trustees approved the plan to put up the Philippine Women’s College of Davao (PWC), which eventually opened its doors to students in 1953.", "score": 0.3440272808074951, "source": "local"}
+{"timestamp": "2025-11-09T17:21:08.643326", "user_message": "FIRST_VISIT", "bot_reply": "Hi there! Need info about our campus?", "score": 1.0, "source": "local"}
+{"timestamp": "2025-11-09T17:21:34.384559", "user_message": "Yes", "bot_reply": "model='mistral' created_at='2025-11-09T09:21:34.3702657Z' done=True done_reason='stop' total_duration=20173782500 load_duration=17345768800 prompt_eval_count=20 prompt_eval_duration=180535700 eval_count=59 eval_duration=2624029800 message=Message(role='assistant', content=\" Hello there! I'm YXA, your helpful and friendly campus assistant. How can I assist you today? Whether it's about class schedules, campus events, or just answering some questions, I'm here to help! Let me know what you need. 😊\", thinking=None, images=None, tool_name=None, tool_calls=None)", "score": 0.5, "source": "mistral"}
+{"timestamp": "2025-11-09T17:22:14.359705", "user_message": "What is the mision of pwc", "bot_reply": "model='mistral' created_at='2025-11-09T09:22:14.3444419Z' done=True done_reason='stop' total_duration=4921961800 load_duration=19577600 prompt_eval_count=27 prompt_eval_duration=171046800 eval_count=108 eval_duration=4694389000 message=Message(role='assistant', content=\" PwC (PricewaterhouseCoopers) is one of the world's leading professional services networks. Their mission is to build trust and solve important problems for their clients by helping them create value and realize their potential. They achieve this through a network of firms in 158 countries, with more than 276,000 people across various business lines including Assurance, Tax & Legal Services, Consulting Services, and Deals. Their purpose is to build trust in society and solve important problems.\", thinking=None, images=None, tool_name=None, tool_calls=None)", "score": 0.5, "source": "mistral"}
+{"timestamp": "2025-11-09T17:22:33.464899", "user_message": "mision", "bot_reply": "model='mistral' created_at='2025-11-09T09:22:33.4550299Z' done=True done_reason='stop' total_duration=5322854600 load_duration=33167400 prompt_eval_count=21 prompt_eval_duration=351332600 eval_count=113 eval_duration=4906779000 message=Message(role='assistant', content=\" As a campus assistant named YXA, my mission is to support the students, faculty, and staff of our university by providing helpful and friendly assistance in various areas such as academic advising, course registration, campus resources, event information, and more. My goal is to create an inclusive and supportive environment where everyone feels valued and empowered to succeed academically and personally. I am here to facilitate a smooth transition for new students, guide current students with their academic journey, and assist faculty and staff in navigating the university's resources and services effectively.\", thinking=None, images=None, tool_name=None, tool_calls=None)", "score": 0.5, "source": "mistral"}
+{"timestamp": "2025-11-09T17:38:55.084844", "user_message": "FIRST_VISIT", "bot_reply": "Hello! I'm YXA, your campus assistant. How can I help you today?", "score": 1.0, "source": "local"}
+{"timestamp": "2025-11-09T17:38:58.976007", "user_message": "Hi", "bot_reply": "Hey! Need info about campus?", "score": 1.0, "source": "local"}
+{"timestamp": "2025-11-09T17:39:31.551832", "user_message": "Yes", "bot_reply": "model='mistral' created_at='2025-11-09T09:39:31.5369208Z' done=True done_reason='stop' total_duration=27309786500 load_duration=21860123900 prompt_eval_count=55 prompt_eval_duration=334700200 eval_count=101 eval_duration=5049254700 message=Message(role='assistant', content=\" Hello there! It's great to have you around. I'm YXA, your friendly campus assistant here to help you navigate through our university life with ease. Whether it's about classes, events, or campus resources, feel free to ask me anything!\\n\\nSo, what can I assist you with today? Do you need some information about upcoming events on campus, or perhaps you're looking for help with coursework or study strategies? I'm here to help!\", thinking=None, images=None, tool_name=None, tool_calls=None)", "score": 0.5, "source": "mistral"}
+{"timestamp": "2025-11-09T17:40:04.071868", "user_message": "So mistral what is the pwc stand for", "bot_reply": "model='mistral' created_at='2025-11-09T09:40:04.0619504Z' done=True done_reason='stop' total_duration=4561574200 load_duration=19191000 prompt_eval_count=64 prompt_eval_duration=213604000 eval_count=85 eval_duration=4293251800 message=Message(role='assistant', content=\" Hello there! The acronym PWC stands for PricewaterhouseCoopers. It's one of the Big Four accounting firms, along with Deloitte, Ernst & Young, and KPMG. They provide services in various areas such as assurance, consulting, tax, and advisory. Hope this helps! If you have any more questions or need further clarification, feel free to ask!\", thinking=None, images=None, tool_name=None, tool_calls=None)", "score": 0.5, "source": "mistral"}
+{"timestamp": "2025-11-09T17:40:41.025553", "user_message": "No mistral is philippines Woman college why cant you be more practical about this question", "bot_reply": "Hey! Need info about campus?", "score": 1.0, "source": "local"}
+{"timestamp": "2025-11-09T17:49:14.725069", "user_message": "FIRST_VISIT", "bot_reply": "Hi there! Need info about our campus?", "score": 1.0, "source": "local", "session_id": "e1b5c306-8d1c-4cff-b0a0-9abe592354dc"}
+{"timestamp": "2025-11-09T17:49:17.423698", "user_message": "FIRST_VISIT", "bot_reply": "Hey! I'm here to answer your questions about the campus 😊", "score": 1.0, "source": "local", "session_id": "1eb60de2-5543-48e2-a2df-63d67ab247c1"}
+{"timestamp": "2025-11-09T17:49:22.902985", "user_message": "FIRST_VISIT", "bot_reply": "Hey! I'm here to answer your questions about the campus 😊", "score": 1.0, "source": "local", "session_id": "6ea5f90e-4b5e-47db-8cf6-366e5115b595"}
+{"timestamp": "2025-11-09T17:49:32.267194", "user_message": "FIRST_VISIT", "bot_reply": "Hey! I'm here to answer your questions about the campus 😊", "score": 1.0, "source": "local", "session_id": "1ce82299-79ee-4740-bf10-e7f074655e3f"}
+{"timestamp": "2025-11-09T17:49:43.652683", "user_message": "FIRST_VISIT", "bot_reply": "Hey! I'm here to answer your questions about the campus 😊", "score": 1.0, "source": "local", "session_id": "3400f042-ed5c-4040-83a6-0c898aeb3f7b"}
+{"timestamp": "2025-11-09T17:49:47.205225", "user_message": "FIRST_VISIT", "bot_reply": "Hey! I'm here to answer your questions about the campus 😊", "score": 1.0, "source": "local", "session_id": "d3e3ca6d-36f2-4ba1-8ec7-e5b432a348c8"}
+{"timestamp": "2025-11-09T17:49:54.471724", "user_message": "FIRST_VISIT", "bot_reply": "Hello! I'm YXA, your campus assistant. How can I help you today?", "score": 1.0, "source": "local", "session_id": "6f880b39-50d8-4563-968b-8fd471ebe6da"}
+{"timestamp": "2025-11-09T17:50:17.706564", "user_message": "FIRST_VISIT", "bot_reply": "Hello! I'm YXA, your campus assistant. How can I help you today?", "score": 1.0, "source": "local", "session_id": "2fef3e5a-9cc2-4e1a-a5a3-466cd605b7f0"}
+{"timestamp": "2025-11-09T17:50:24.602938", "user_message": "FIRST_VISIT", "bot_reply": "Hey! I'm here to answer your questions about the campus 😊", "score": 1.0, "source": "local", "session_id": "dd511076-32d4-4638-8685-a93c1cfbc93b"}
+{"timestamp": "2025-11-09T17:50:27.041012", "user_message": "FIRST_VISIT", "bot_reply": "Hey! I'm here to answer your questions about the campus 😊", "score": 1.0, "source": "local", "session_id": "18f1f6ec-1d2e-4525-9b50-7aea8a85713b"}
+{"timestamp": "2025-11-09T17:50:28.909360", "user_message": "FIRST_VISIT", "bot_reply": "Hey! I'm here to answer your questions about the campus 😊", "score": 1.0, "source": "local", "session_id": "97721b51-d5e6-4e07-b3f9-fa30a072f7ad"}
+{"timestamp": "2025-11-09T17:50:31.074548", "user_message": "FIRST_VISIT", "bot_reply": "Hello! I'm YXA, your campus assistant. How can I help you today?", "score": 1.0, "source": "local", "session_id": "cc14eac6-d567-493b-a333-3d361a9a26a8"}
+{"timestamp": "2025-11-09T17:58:19.675562", "user_message": "FIRST_VISIT", "bot_reply": "Hi there! Need info about our campus?", "score": 1.0, "source": "local", "session_id": "ec642766-201d-483d-ba35-f02a9223412b"}
+{"timestamp": "2025-11-09T17:58:26.602321", "user_message": "FIRST_VISIT", "bot_reply": "Hey! I'm here to answer your questions about the campus 😊", "score": 1.0, "source": "local", "session_id": "1e36e27b-e455-470d-84af-fe829beebe64"}
+{"timestamp": "2025-11-09T17:58:43.105692", "user_message": "FIRST_VISIT", "bot_reply": "Hey! I'm here to answer your questions about the campus 😊", "score": 1.0, "source": "local", "session_id": "7167aa56-41a0-4643-bb91-ef54337c3d6f"}
+{"timestamp": "2025-11-09T18:02:07.095921", "user_message": "FIRST_VISIT", "bot_reply": "Hey! I'm here to answer your questions about the campus 😊", "score": 1.0, "source": "local", "session_id": "3505f159-8f2f-4d46-8a9f-86f72d39e38f"}
+{"timestamp": "2025-11-09T18:02:13.088414", "user_message": "FIRST_VISIT", "bot_reply": "Hi there! Need info about our campus?", "score": 1.0, "source": "local", "session_id": "1aa440e3-cc63-40a5-b76c-5be12e2723eb"}
+{"timestamp": "2025-11-09T18:02:16.560493", "user_message": "FIRST_VISIT", "bot_reply": "Hey! I'm here to answer your questions about the campus 😊", "score": 1.0, "source": "local", "session_id": "d51b8ec9-327a-4faf-bc18-9c7cc8b5d2d3"}
+{"timestamp": "2025-11-09T18:02:24.468197", "user_message": "FIRST_VISIT", "bot_reply": "Hi there! Need info about our campus?", "score": 1.0, "source": "local", "session_id": "68bc1068-70b5-41b2-9c8e-35e28a563d9b"}
+{"timestamp": "2025-11-09T18:50:13.188124", "user_message": "👋 FIRST_GREETING", "bot_reply": "Hey! Welcome! I can tell you about class schedules, library hours, campus history and more!", "score": 1.0, "source": "local", "session_id": "a877895d-ec75-461e-a2df-10eda74f974e"}
+{"timestamp": "2025-11-09T18:50:26.514263", "user_message": "👋 FIRST_GREETING", "bot_reply": "Hello! I'm YXA, your campus assistant! Ask me about classes, library, or cafeteria! 🎓", "score": 1.0, "source": "local", "session_id": "8bda497f-ef17-4ba0-9861-8c98b0a6d026"}
+{"timestamp": "2025-11-09T18:50:31.758246", "user_message": "👋 FIRST_GREETING", "bot_reply": "Hi there! I'm here to help with campus life. What would you like to know? 😊", "score": 1.0, "source": "local", "session_id": "5529df05-84c5-4770-b7e0-f2c7325132b8"}
+{"timestamp": "2025-11-09T18:50:38.377103", "user_message": "👋 FIRST_GREETING", "bot_reply": "Hi there! I'm here to help with campus life. What would you like to know? 😊", "score": 1.0, "source": "local", "session_id": "a3c3f530-d4d3-4831-b825-1006ae89940a"}
+{"timestamp": "2025-11-09T18:51:26.696710", "user_message": "👋 FIRST_GREETING", "bot_reply": "Hello! I'm YXA, your campus assistant! Ask me about classes, library, or cafeteria! 🎓", "score": 1.0, "source": "local", "session_id": "9b6e7cf0-dbd4-48e8-a07f-705de63ba747"}
+{"timestamp": "2025-11-09T19:54:49.408265", "user_message": "👋 FIRST_GREETING", "bot_reply": "Hey! Welcome! I can tell you about class schedules, library hours, campus history and more!", "score": 1.0, "source": "local", "session_id": "7dd64684-87c4-4a7e-877f-876641cd492a"}
+{"timestamp": "2025-11-09T19:54:54.064947", "user_message": "👋 FIRST_GREETING", "bot_reply": "Hi there! I'm here to help with campus life. What would you like to know? 😊", "score": 1.0, "source": "local", "session_id": "b30ed267-2de5-4799-bda3-3f376223d36f"}
+{"timestamp": "2025-11-09T19:55:01.890916", "user_message": "👋 FIRST_GREETING", "bot_reply": "Hi there! I'm here to help with campus life. What would you like to know? 😊", "score": 1.0, "source": "local", "session_id": "92acda60-858e-45c2-83f9-79a76476493a"}
+{"timestamp": "2025-11-09T19:55:04.365394", "user_message": "👋 FIRST_GREETING", "bot_reply": "Hey! Welcome! I can tell you about class schedules, library hours, campus history and more!", "score": 1.0, "source": "local", "session_id": "94c6f4b7-8d2f-42b8-bbc3-0dc202a3f809"}
+{"timestamp": "2025-11-09T19:55:20.296750", "user_message": "👋 FIRST_GREETING", "bot_reply": "Hey! Welcome! I can tell you about class schedules, library hours, campus history and more!", "score": 1.0, "source": "local", "session_id": "b341b422-d900-4db2-9704-75c39c681ed3"}
+{"timestamp": "2025-11-09T19:55:34.683309", "user_message": "👋 FIRST_GREETING", "bot_reply": "Hello! I'm YXA, your campus assistant! Ask me about classes, library, or cafeteria! 🎓", "score": 1.0, "source": "local", "session_id": "b412e21c-32f3-412e-8c1b-4d5bb2978597"}
+{"timestamp": "2025-11-09T19:55:39.002831", "user_message": "👋 FIRST_GREETING", "bot_reply": "Hey! Welcome! I can tell you about class schedules, library hours, campus history and more!", "score": 1.0, "source": "local", "session_id": "fdeb9314-aeb3-4d75-b39f-94bb434103d4"}
+{"timestamp": "2025-11-09T19:55:42.505589", "user_message": "👋 FIRST_GREETING", "bot_reply": "Hey! Welcome! I can tell you about class schedules, library hours, campus history and more!", "score": 1.0, "source": "local", "session_id": "94474c9f-b3fe-48c0-8383-70923dc145d0"}
+{"timestamp": "2025-11-09T21:20:52.872047", "user_message": "what time will lunch serve", "bot_reply": "Lunch is served from 11:00 AM to 1:30 PM in the cafeteria. The cafeteria is open from 7:30 AM to 6:00 PM.", "score": 0.95, "source": "local", "session_id": "127.0.0.1_21d5ba79"}
+{"timestamp": "2025-11-09T21:21:00.400289", "user_message": "ohhmyyy thank you", "bot_reply": "You're welcome! Don't hesitate to ask if you need more information!", "score": 0.9, "source": "small_talk", "session_id": "127.0.0.1_21d5ba79"}
+{"timestamp": "2025-11-09T21:21:28.177105", "user_message": "what is pwc stand for", "bot_reply": "PWC stands for Philippine Women's College. It's a private college located in Manila, Philippines founded in 1919 by Conrado and Francisca Benitez.", "score": 0.7, "source": "mistral", "session_id": "127.0.0.1_21d5ba79"}
+{"timestamp": "2025-11-09T21:21:44.362000", "user_message": "is pwc in davao?", "bot_reply": "No, Philippine Women's College (PWC) is not located in Davao. PWC is a college based in Manila, Philippines.", "score": 0.7, "source": "mistral", "session_id": "127.0.0.1_21d5ba79"}
+{"timestamp": "2025-11-10T11:59:11.414539", "user_message": "Tell me about campus history", "bot_reply": "Hi there! Ready to explore campus life? What would you like to know?", "score": 0.9, "source": "small_talk", "session_id": "session_1762747141822"}
+{"timestamp": "2025-11-10T11:59:13.184808", "user_message": "When is lunch?", "bot_reply": "Lunch is served from 11:00 AM to 1:30 PM in the cafeteria. The cafeteria is open from 7:30 AM to 6:00 PM.", "score": 0.95, "source": "local", "session_id": "session_1762747141822"}
+{"timestamp": "2025-11-10T11:59:26.749537", "user_message": "tell me campus history", "bot_reply": "Hey! Great to see you! Ask me about classes, library, cafeteria, or campus history!", "score": 0.9, "source": "small_talk", "session_id": "session_1762747141822"}
+{"timestamp": "2025-11-10T11:59:34.444467", "user_message": "Hello", "bot_reply": "Hello! I'm YXA, your campus assistant! How can I help you today? 😊", "score": 0.9, "source": "small_talk", "session_id": "session_1762747141822"}
+{"timestamp": "2025-11-10T11:59:36.682660", "user_message": "Library hours?", "bot_reply": "Library hours: 8 AM–8 PM weekdays, 9 AM–5 PM weekends.", "score": 0.95, "source": "local", "session_id": "session_1762747141822"}
+{"timestamp": "2025-11-10T12:00:44.179491", "user_message": "What is pwc stand for", "bot_reply": "PWC stands for Philippine Women's College. 😊", "score": 0.7, "source": "mistral", "session_id": "session_1762747141822"}
+{"timestamp": "2025-11-10T12:00:48.012019", "user_message": "What time does class start?", "bot_reply": "Classes start at 8:00 AM every weekday.", "score": 0.95, "source": "local", "session_id": "session_1762747141822"}
+{"timestamp": "2025-11-10T12:00:58.664718", "user_message": "Flag ceremony time?", "bot_reply": "The flag ceremony starts at 7:30 AM.", "score": 0.95, "source": "local", "session_id": "session_1762747141822"}
+{"timestamp": "2025-11-10T17:26:02.895723", "user_message": "When is lunch?", "bot_reply": "Lunch is served from 11:00 AM to 1:30 PM in the cafeteria. The cafeteria is open from 7:30 AM to 6:00 PM.", "score": 0.95, "source": "local", "session_id": "session_1762766737900"}
+{"timestamp": "2025-11-10T17:26:10.841639", "user_message": "Flag ceremony time?", "bot_reply": "The flag ceremony starts at 7:30 AM.", "score": 0.95, "source": "local", "session_id": "session_1762766737900"}
+{"timestamp": "2025-11-10T17:26:12.957502", "user_message": "What time does class start?", "bot_reply": "Classes start at 8:00 AM every weekday.", "score": 0.95, "source": "local", "session_id": "session_1762766737900"}
+{"timestamp": "2025-11-10T17:26:16.535100", "user_message": "Tell me about campus history", "bot_reply": "Good day! I'm here to help with all things campus-related. What's on your mind?", "score": 0.9, "source": "small_talk", "session_id": "session_1762766737900"}
+{"timestamp": "2025-11-10T17:26:28.303908", "user_message": "Tell me about campus history", "bot_reply": "Hey! Great to see you! Ask me about classes, library, cafeteria, or campus history!", "score": 0.9, "source": "small_talk", "session_id": "session_1762766737900"}
+{"timestamp": "2025-11-10T17:27:04.749030", "user_message": "What is the background of pwc", "bot_reply": "Philippine Women's College, or PWC, was established in 1919 by Conrado and Francisca Benitez. Their mission was to provide a supportive and inclusive learning environment for women.", "score": 0.7, "source": "mistral", "session_id": "session_1762766737900"}
+{"timestamp": "2025-11-10T17:27:34.297630", "user_message": "But right now man are enable to enroll in pwc davao", "bot_reply": "Enrolling at PWC Davao is currently possible! You can visit their official website or contact them directly for more information on the application process. Good luck and welcome to the PWC family!", "score": 0.7, "source": "mistral", "session_id": "session_1762766737900"}
+{"timestamp": "2025-11-10T17:27:50.909900", "user_message": "Thank you", "bot_reply": "You're welcome! Don't hesitate to ask if you need more information!", "score": 0.9, "source": "small_talk", "session_id": "session_1762766737900"}
+{"timestamp": "2025-11-10T18:15:00.984522", "user_message": "What strands are offered for Senior High School at PWC?", "bot_reply": "Hi there! Ready to explore campus life? What would you like to know?", "score": 0.9, "source": "small_talk", "session_id": "session_1762769679383"}
+{"timestamp": "2025-11-10T18:15:03.352196", "user_message": "What strands are offered for Senior High School at PWC?", "bot_reply": "Hey! Great to see you! Ask me about classes, library, cafeteria, or campus history!", "score": 0.9, "source": "small_talk", "session_id": "session_1762769679383"}
+{"timestamp": "2025-11-10T18:15:05.014251", "user_message": "Tell me about campus history", "bot_reply": "Good day! I'm here to help with all things campus-related. What's on your mind?", "score": 0.9, "source": "small_talk", "session_id": "session_1762769679383"}
+{"timestamp": "2025-11-10T18:15:06.169775", "user_message": "When is lunch?", "bot_reply": "Lunch is served from 11:00 AM to 1:30 PM in the cafeteria. The cafeteria is open from 7:30 AM to 6:00 PM.", "score": 0.95, "source": "local", "session_id": "session_1762769679383"}
+{"timestamp": "2025-11-10T18:15:09.219135", "user_message": "Flag ceremony time?", "bot_reply": "The flag ceremony starts at 7:30 AM.", "score": 0.95, "source": "local", "session_id": "session_1762769679383"}
+{"timestamp": "2025-11-10T18:15:10.748891", "user_message": "What strands are offered for Senior High School at PWC?", "bot_reply": "Hello! I'm YXA, your campus assistant! How can I help you today? 😊", "score": 0.9, "source": "small_talk", "session_id": "session_1762769679383"}
+{"timestamp": "2025-11-10T18:15:32.751278", "user_message": "What are the strand that effered for senior high school at pwc What strands are offered for Senior High School at PWC?", "bot_reply": "Hi there! Ready to explore campus life? What would you like to know?", "score": 0.9, "source": "small_talk", "session_id": "session_1762769679383"}
+{"timestamp": "2025-11-10T18:15:35.470270", "user_message": "Cafeteria schedule?", "bot_reply": "Cafeteria is open from 7:30 AM to 6:00 PM.", "score": 0.95, "source": "local", "session_id": "session_1762769679383"}
+{"timestamp": "2025-11-10T18:15:36.579441", "user_message": "What time does class start?", "bot_reply": "Classes start at 8:00 AM every weekday.", "score": 0.95, "source": "local", "session_id": "session_1762769679383"}
+{"timestamp": "2025-11-10T18:16:05.825221", "user_message": "what is pwc stand for", "bot_reply": "PWC stands for Philippine Women's College. It is a private college in the Philippines offering various undergraduate and graduate programs for women and men.", "score": 0.7, "source": "mistral", "session_id": "session_1762769679383"}
